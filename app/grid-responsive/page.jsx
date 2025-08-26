@@ -5,12 +5,12 @@ const GridResponsive = () => {
   return (
     <Row gutter={[16, 16]}>
       <Col xs={24} md={12}>
-        <div style={{ padding: '16px', background: '#f0f2f5', textAlign: 'center' }}>
-          <h2>Welcome</h2>
+        <div style={{ padding: '16px', background: 'red', textAlign: 'center' }}>
+          <h2 style={{ color : 'white' }}>Welcome</h2>
         </div>
       </Col>
       <Col xs={24} md={12}>
-        <div style={{ padding: '16px', background: '#fafafa', textAlign: 'center' }}>
+        <div style={{ padding: '16px', background: 'blue', textAlign: 'center' }}>
           <Button type="primary">Click Me</Button>
         </div>
       </Col>
